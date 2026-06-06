@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>توثيق عقد إيجار بالخرج | مكتب ريان للعقارات</title>
+<meta name="description" content="وثّق عقد إيجارك عبر منصة إيجار في دقائق. مكتب ريان للعقارات - الخرج">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:    #1B2F4E;
+  --navy2:   #152540;
+  --navy3:   #243d63;
+  --gold:    #C8963C;
+  --gold2:   #E0B060;
+  --gold3:   #9A7028;
+  --cream:   #F8F5EF;
+  --cream2:  #EDE8DF;
+  --white:   #FFFFFF;
+  --text:    #1a1a2e;
+  --muted:   #5a6a7a;
+  --wa:      #25D366;
+  --wa2:     #1aab52;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Tajawal',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden;line-height:1.7;}
+
+/* ── HERO ── */
+.hero{
+  background:linear-gradient(160deg,var(--navy2) 0%,var(--navy) 60%,var(--navy3) 100%);
+  color:var(--white);padding:70px 24px 64px;text-align:center;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 80% 60% at 50% -10%,rgba(200,150,60,0.18) 0%,transparent 65%);
+}
+.hero::after{
+  content:'';position:absolute;inset:0;pointer-events:none;opacity:0.025;
+  background-image:linear-gradient(rgba(200,150,60,0.8) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(200,150,60,0.8) 1px,transparent 1px);
+  background-size:50px 50px;
+}
+.hero-badge{
+  position:relative;z-index:2;
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(200,150,60,0.15);border:1px solid rgba(200,150,60,0.4);
+  color:var(--gold2);padding:6px 18px;border-radius:30px;
+  font-size:13px;font-weight:700;letter-spacing:0.8px;margin-bottom:24px;
+}
+.hero h1{
+  position:relative;z-index:2;
+  font-size:clamp(1.9rem,5.5vw,3rem);font-weight:900;line-height:1.25;
+  margin-bottom:14px;
+}
+.hero h1 em{color:var(--gold2);font-style:normal;display:block;}
+.hero .sub{
+  position:relative;z-index:2;
+  font-size:clamp(1rem,2.5vw,1.12rem);color:rgba(255,255,255,0.7);
+  max-width:520px;margin:0 auto 32px;line-height:1.85;
+}
+.wa-hero{
+  position:relative;z-index:2;
+  display:inline-flex;align-items:center;gap:12px;
+  background:var(--wa);color:var(--white);
+  font-family:'Tajawal',sans-serif;font-size:18px;font-weight:900;
+  padding:18px 42px;border-radius:50px;border:none;cursor:pointer;
+  box-shadow:0 10px 35px rgba(37,211,102,0.45);transition:all 0.3s;
+  text-decoration:none;
+}
+.wa-hero:hover{background:var(--wa2);transform:translateY(-3px);box-shadow:0 16px 45px rgba(37,211,102,0.55);}
+.wa-icon-lg{font-size:22px;}
+.hero-note{position:relative;z-index:2;margin-top:16px;font-size:12.5px;color:rgba(255,255,255,0.45);}
+
+/* ── PROBLEM / SOLUTION ── */
+.ps-section{background:var(--white);padding:72px 24px;}
+.ps-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:32px;}
+.ps-box{border-radius:18px;padding:32px 28px;}
+.ps-problem{background:#fff5f5;border:1.5px solid #f5c0c0;}
+.ps-solution{background:#f0faf4;border:1.5px solid #a8e0bc;}
+.ps-label{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  margin-bottom:18px;padding:5px 14px;border-radius:20px;
+}
+.ps-problem .ps-label{background:#fee2e2;color:#c0392b;}
+.ps-solution .ps-label{background:#d1fae5;color:#166534;}
+.ps-box h3{font-size:1.18rem;font-weight:800;margin-bottom:14px;}
+.ps-box ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.ps-box ul li{display:flex;align-items:flex-start;gap:10px;font-size:0.95rem;color:var(--muted);}
+.ps-box ul li span{flex-shrink:0;font-size:17px;margin-top:1px;}
+
+/* ── WHY ── */
+.why-section{background:var(--cream2);padding:72px 24px;}
+.sec-head{text-align:center;margin-bottom:50px;}
+.sec-tag{
+  display:inline-block;color:var(--gold3);font-size:11px;font-weight:800;
+  letter-spacing:3px;text-transform:uppercase;border-bottom:2px solid var(--gold);
+  padding-bottom:3px;margin-bottom:14px;
+}
+.sec-head h2{font-size:clamp(1.6rem,4vw,2.5rem);font-weight:900;color:var(--navy);margin-bottom:10px;}
+.sec-head p{color:var(--muted);font-size:0.97rem;max-width:480px;margin:0 auto;}
+.divider{width:52px;height:4px;background:linear-gradient(90deg,var(--gold3),var(--gold2));margin:12px auto 0;border-radius:2px;}
+
+.why-grid{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;}
+.why-card{
+  background:var(--white);border:1px solid rgba(27,47,78,0.1);
+  border-radius:18px;padding:30px 22px;text-align:center;transition:0.3s;
+  box-shadow:0 2px 14px rgba(27,47,78,0.06);
+}
+.why-card:hover{transform:translateY(-5px);box-shadow:0 12px 32px rgba(27,47,78,0.12);border-color:rgba(200,150,60,0.3);}
+.why-icon{
+  width:58px;height:58px;margin:0 auto 16px;
+  background:linear-gradient(135deg,var(--navy),var(--navy3));
+  border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;
+  box-shadow:0 6px 18px rgba(27,47,78,0.25);
+}
+.why-card h4{font-size:1.05rem;font-weight:800;color:var(--navy);margin-bottom:8px;}
+.why-card p{font-size:0.88rem;color:var(--muted);line-height:1.72;}
+
+/* ── SERVICES ── */
+.services-section{background:var(--white);padding:72px 24px;}
+.svc-grid{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;}
+.svc-card{
+  background:var(--cream);border:1.5px solid rgba(27,47,78,0.1);
+  border-radius:18px;padding:30px 24px;position:relative;overflow:hidden;transition:0.3s;
+}
+.svc-card::before{
+  content:'';position:absolute;top:0;right:0;left:0;height:4px;
+  background:linear-gradient(90deg,var(--navy),var(--navy3));
+}
+.svc-card:hover{transform:translateY(-5px);box-shadow:0 14px 36px rgba(27,47,78,0.1);border-color:rgba(200,150,60,0.35);}
+.svc-num{
+  width:40px;height:40px;border-radius:10px;
+  background:linear-gradient(135deg,var(--gold3),var(--gold));
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;font-weight:900;color:var(--white);margin-bottom:16px;
+}
+.svc-card h3{font-size:1.12rem;font-weight:800;color:var(--navy);margin-bottom:10px;}
+.svc-card p{font-size:0.9rem;color:var(--muted);line-height:1.75;margin-bottom:22px;}
+.svc-wa{
+  display:inline-flex;align-items:center;gap:7px;
+  background:linear-gradient(135deg,var(--gold3),var(--gold));color:var(--white);
+  font-family:'Tajawal',sans-serif;font-size:14px;font-weight:800;
+  padding:10px 22px;border-radius:30px;border:none;cursor:pointer;
+  box-shadow:0 4px 14px rgba(200,150,60,0.35);transition:0.3s;
+}
+.svc-wa:hover{filter:brightness(1.1);transform:scale(1.04);box-shadow:0 8px 22px rgba(200,150,60,0.5);}
+
+/* ── CTA FINAL ── */
+.cta-section{
+  background:linear-gradient(150deg,var(--navy2) 0%,var(--navy) 55%,var(--navy3) 100%);
+  padding:80px 24px;text-align:center;position:relative;overflow:hidden;
+}
+.cta-section::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 70% 60% at 50% 100%,rgba(200,150,60,0.14) 0%,transparent 65%);
+}
+.cta-section h2{
+  position:relative;z-index:2;
+  font-size:clamp(1.7rem,4.5vw,2.7rem);font-weight:900;color:var(--white);
+  margin-bottom:14px;line-height:1.3;
+}
+.cta-section h2 em{color:var(--gold2);font-style:normal;}
+.cta-section p{
+  position:relative;z-index:2;
+  color:rgba(255,255,255,0.65);font-size:1rem;max-width:480px;
+  margin:0 auto 36px;line-height:1.82;
+}
+.wa-cta{
+  position:relative;z-index:2;
+  display:inline-flex;align-items:center;gap:12px;
+  background:var(--wa);color:var(--white);
+  font-family:'Tajawal',sans-serif;font-size:18px;font-weight:900;
+  padding:18px 46px;border-radius:50px;border:none;cursor:pointer;
+  box-shadow:0 10px 38px rgba(37,211,102,0.45);transition:0.3s;
+  text-decoration:none;
+}
+.wa-cta:hover{background:var(--wa2);transform:translateY(-3px);box-shadow:0 16px 48px rgba(37,211,102,0.55);}
+.cta-trust{
+  position:relative;z-index:2;
+  margin-top:24px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;
+}
+.trust-item{display:flex;align-items:center;gap:6px;color:rgba(255,255,255,0.55);font-size:13px;}
+.trust-item span{font-size:15px;}
+
+/* ── FOOTER ── */
+footer{background:var(--navy2);padding:30px 24px;text-align:center;border-top:1px solid rgba(200,150,60,0.15);}
+footer p{color:rgba(255,255,255,0.4);font-size:13px;}
+footer a{color:var(--gold);text-decoration:none;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:640px){
+  .ps-inner{grid-template-columns:1fr;}
+  .hero h1{font-size:1.75rem;}
+  .wa-hero,.wa-cta{font-size:16px;padding:16px 32px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">📍 مكتب ريان للعقارات — الخرج</div>
+  <h1>وثّق عقد إيجارك الآن<em>في دقائق عبر منصة إيجار</em></h1>
+  <p class="sub">بدون تعقيد، بدون أخطاء، بدون إضاعة وقت — نتولى التوثيق الرسمي من أول خطوة لآخر خطوة</p>
+  <a href="https://wa.me/966535302425?text=%D9%88%D8%AB%D9%91%D9%82%20%D8%B9%D9%82%D8%AF%20%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1" class="wa-hero" onclick="toWA(this.href);return false;">
+    <span class="wa-icon-lg">💬</span> تواصل معنا الآن
+  </a>
+  <p class="hero-note">✓ رد فوري &nbsp;·&nbsp; ✓ خدمة متكاملة &nbsp;·&nbsp; ✓ توثيق رسمي معتمد</p>
+</section>
+
+<!-- PROBLEM / SOLUTION -->
+<section class="ps-section">
+  <div class="ps-inner">
+    <div class="ps-box ps-problem">
+      <div class="ps-label">😟 المشكلة</div>
+      <h3>كثير ناس يعانون من:</h3>
+      <ul>
+        <li><span>❌</span>التسجيل في منصة إيجار معقد ومحيّر</li>
+        <li><span>❌</span>الخوف من عقد غير موثق يضيّع حقوقهم</li>
+        <li><span>❌</span>أخطاء في البيانات تسبب رفض العقد</li>
+        <li><span>❌</span>إضاعة ساعات في الإجراءات بدون نتيجة</li>
+      </ul>
+    </div>
+    <div class="ps-box ps-solution">
+      <div class="ps-label">✅ الحل</div>
+      <h3>مكتب ريان يتولى كل شيء:</h3>
+      <ul>
+        <li><span>✓</span>نسجّل ونوثق العقد بشكل صحيح من أول مرة</li>
+        <li><span>✓</span>نضمن تطابق البيانات مع متطلبات المنصة</li>
+        <li><span>✓</span>توثيق رسمي يحفظ حقوق المالك والمستأجر</li>
+        <li><span>✓</span>ننهي كل شيء في وقت قصير بدون عناء</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why-section">
+  <div class="sec-head">
+    <div class="sec-tag">لماذا ريان؟</div>
+    <h2>راحة بالك تبدأ من هنا</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">⚡</div>
+      <h4>سرعة الإنجاز</h4>
+      <p>نوثق عقدك في أسرع وقت ممكن بدون تأخير أو انتظار</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🛡️</div>
+      <h4>توثيق موثوق</h4>
+      <p>عقدك رسمي ومعتمد عبر منصة إيجار الحكومية بشكل كامل</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🤝</div>
+      <h4>خبرة ميدانية</h4>
+      <p>نعرف السوق المحلي في الخرج ونفهم احتياجاتك بدقة</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">😌</div>
+      <h4>راحة البال</h4>
+      <p>أنت تتواصل معنا، ونحن نتولى كل التفاصيل عنك</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section">
+  <div class="sec-head">
+    <div class="sec-tag">خدماتنا</div>
+    <h2>كل ما تحتاجه في مكان واحد</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card">
+      <div class="svc-num">01</div>
+      <h3>توثيق عقود الإيجار</h3>
+      <p>نوثق عقود الإيجار عبر منصة إيجار بشكل رسمي وصحيح، ونضمن حقوق جميع الأطراف.</p>
+      <button class="svc-wa" onclick="toWA('https://wa.me/966535302425?text=' + encodeURIComponent('السلام عليكم، حبيت استفسر بخصوص توثيق عقود الإيجار'))">💬 استفسر الآن</button>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">02</div>
+      <h3>بيع وتأجير العقارات</h3>
+      <p>نسوّق عقارك بفاعلية ونجد لك المستأجر أو المشتري المناسب في أسرع وقت.</p>
+      <button class="svc-wa" onclick="toWA('https://wa.me/966535302425?text=' + encodeURIComponent('السلام عليكم، حبيت استفسر بخصوص بيع وتأجير العقارات'))">💬 استفسر الآن</button>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">03</div>
+      <h3>إدارة العقارات</h3>
+      <p>ندير عقارك بالكامل من تحصيل الإيجارات إلى الصيانة والمتابعة بدون أي عناء منك.</p>
+      <button class="svc-wa" onclick="toWA('https://wa.me/966535302425?text=' + encodeURIComponent('السلام عليكم، حبيت استفسر بخصوص إدارة العقارات'))">💬 استفسر الآن</button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-section">
+  <h2>جاهز تُوثّق عقدك؟<em>تواصل معنا الآن</em></h2>
+  <p>لا تترك عقدك بدون توثيق رسمي — خطوة واحدة على الواتساب تكفي</p>
+  <a href="https://wa.me/966535302425?text=%D9%88%D8%AB%D9%91%D9%82%20%D8%B9%D9%82%D8%AF%20%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1" class="wa-cta" onclick="toWA(this.href);return false;">
+    <span style="font-size:22px">💬</span> ابدأ الآن على الواتساب
+  </a>
+  <div class="cta-trust">
+    <div class="trust-item"><span>✓</span> رد فوري</div>
+    <div class="trust-item"><span>✓</span> توثيق رسمي عبر إيجار</div>
+    <div class="trust-item"><span>✓</span> مكتب معتمد بالخرج</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 مكتب ريان للعقارات — الخرج &nbsp;|&nbsp; <a href="privacy.html">سياسة الخصوصية</a></p>
+</footer>
+
+<script>
+function toWA(url){ window.location.href = url; }
+</script>
+</body>
+</html>
